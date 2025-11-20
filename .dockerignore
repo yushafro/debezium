@@ -1,0 +1,41 @@
+# build artifacts
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# test 
+*_test.go
+
+# git
+.git
+.gitattributes
+.gitignore
+
+# documentation
+*.md
+LICENSE
+
+# docker
+docker-compose.*
+Dockerfile
+.dockerignore
+
+# dependencies
+vendor/
+
+# db
+.DS.store
+Thumbs.db
+
+# logs
+*.log
+
+# node
+node_modules/
+package-lock.json
+
+# idea
+.vscode/
+.idea/
